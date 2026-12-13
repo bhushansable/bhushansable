@@ -8,7 +8,7 @@
 
 ### 🧠 Skills & Technologies
 
-[![My Skills](https://skillicons.dev/icons?i=python,fastapi,html,css,js,mysql,sqlite,git,github,vscode,postman)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,fastapi,html,css,js,postgresql,sqlite,git,github,vscode,postman)](https://skillicons.dev)
 
 ---
 
