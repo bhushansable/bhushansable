@@ -36,17 +36,6 @@ An inventory management system designed to manage products, purchases, sales, an
 
 ---
 
-### 📚 Currently Learning
-
-- Backend Development
-- FastAPI & REST APIs
-- Authentication & JWT
-- PostgreSQL
-- Data Structures & Algorithms
-- Debugging & Problem Solving
-
----
-
 ### 🏆 GitHub Trophies
 
 [![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=bhushansable&theme=onedark&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
